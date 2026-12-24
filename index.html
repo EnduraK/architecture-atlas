@@ -1,0 +1,174 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Architecture Atlas: 705 buildings, 11,500 years, one street</title><meta name="description" content="Walk past 11,500 years of buildings in 3D, from Göbekli Tepe to the Burj Khalifa, all standing at their true heights. Race them, map 705 of them, and play the daily duel."><link rel="canonical" href="https://endurak-architecture-atlas.static.hf.space/"><meta name="theme-color" content="#d3d7d9"><meta property="og:type" content="website"><meta property="og:title" content="Architecture Atlas: 705 buildings, 11,500 years, one street"><meta property="og:description" content="Walk past 11,500 years of buildings in 3D, from Göbekli Tepe to the Burj Khalifa, all standing at their true heights. Race them, map 705 of them, and play the daily duel."><meta property="og:url" content="https://endurak-architecture-atlas.static.hf.space/"><meta property="og:image" content="https://endurak-architecture-atlas.static.hf.space/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://endurak-architecture-atlas.static.hf.space/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e23a0c'/%3E%3Cpath d='M4 27L13 12l9 15z' fill='%23fff'/%3E%3Cpath d='M21 27V6h5v21z' fill='%2314171a'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Architecture Atlas", "url": "https://endurak-architecture-atlas.static.hf.space/", "description": "Walk past 11,500 years of buildings in 3D, from G\u00f6bekli Tepe to the Burj Khalifa, all standing at their true heights. Race them, map 705 of them, and play the daily duel."}</script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
+<style>body{margin:0}[hidden]{display:none!important}</style><style>
+:root{color-scheme:light;--bg:#d3d7d9;--ink:#14171a;--dim:#4d555b;--hot:#e23a0c;--deep:#fff;--l:max(24px,env(safe-area-inset-left,0px));--r:max(24px,env(safe-area-inset-right,0px));--t:env(safe-area-inset-top,0px);--b:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 "Instrument Sans","Helvetica Neue",Arial,sans-serif;-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+#gl{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;outline-offset:-4px}#gl:active{cursor:grabbing}
+#sc{position:fixed;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#d3d7d9f2 14%,#d3d7d9b8 27%,#d3d7d900 43%)}body[data-m=duel] #sc{background:linear-gradient(180deg,#d3d7d9e6 12%,#d3d7d900 30%)}
+header{position:fixed;z-index:4;inset:0 0 auto;display:flex;align-items:center;padding:calc(var(--t) + 10px) var(--r) 0 var(--l);pointer-events:none}
+header>*{pointer-events:auto}
+.logo{font:600 22px/1 "Instrument Sans",Arial,sans-serif;font-stretch:82%;letter-spacing:-.03em;margin-right:auto;min-height:44px;letter-spacing:.01em}
+.ic{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}.ic:hover{background:#0000000f}.ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+#say{position:fixed;z-index:3;left:var(--l);bottom:calc(var(--b) + 98px);width:min(430px,calc(100% - 48px));pointer-events:none;user-select:none;-webkit-user-select:none}
+#say button,#say a,#say input,#say .chips,#say .act{pointer-events:auto}
+h1,h2{font:600 clamp(40px,min(4.9vw,9.4vh),76px)/.95 "Instrument Sans",Arial,sans-serif;font-stretch:82%;letter-spacing:-.045em;margin:0;text-wrap:balance}
+.yr{font:600 26px/1 "Instrument Sans",Arial,sans-serif;font-stretch:82%;letter-spacing:-.03em;color:var(--hot);margin:0 0 10px}
+.fact{margin:14px 0 0;font-size:18px;line-height:1.4;max-width:36ch}
+.nums{display:flex;gap:26px;margin:16px 0 0}.nums b{display:block;font:600 34px/1 "Instrument Sans",Arial,sans-serif;font-stretch:82%;letter-spacing:-.03em}.nums span{font-size:14px;color:var(--dim)}
+.src{font-size:13px;color:var(--dim);margin:12px 0 0}
+.big{min-height:52px;padding:0 26px;border-radius:4px;background:var(--hot);color:#fff;font-weight:700;font-size:17px;margin-top:20px}
+.chip{min-height:44px;padding:0 15px;border-radius:4px;background:var(--deep);font-size:15px;white-space:nowrap;flex:none}.chip:hover{background:#f3f4f4}
+.chip[aria-pressed=true]{background:#14171a;color:#fff;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+#dock{position:fixed;z-index:5;left:0;right:0;bottom:0;display:flex;align-items:center;gap:22px;background:var(--deep);padding:0 var(--r) var(--b) var(--l)}
+#dock nav{display:flex;gap:4px}#dock nav button{min-height:64px;padding:0 14px;font-weight:700;border-top:4px solid transparent}
+#dock nav button[aria-pressed=true]{color:var(--hot);border-color:var(--hot)}
+#scr{flex:1;display:flex;align-items:center;gap:14px}
+#play{min-height:44px;padding:0 18px;border-radius:4px;background:var(--hot);color:var(--deep);font-weight:700;min-width:84px;text-align:center}
+#ts{-webkit-appearance:none;appearance:none;flex:1;height:44px;background:none;margin:0;cursor:pointer}
+#ts::-webkit-slider-runnable-track{height:4px;background:#14171a40}#ts::-moz-range-track{height:4px;background:#14171a40}
+#ts::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:32px;margin-top:-14px;background:var(--hot);border:0;border-radius:3px}
+#ts::-moz-range-thumb{width:16px;height:32px;background:var(--hot);border:0;border-radius:3px}
+.lb{position:fixed;z-index:2;left:0;top:0;pointer-events:none;font:600 24px/1 "Instrument Sans",Arial,sans-serif;font-stretch:82%;letter-spacing:-.03em;color:var(--hot);white-space:nowrap}
+#you{font:700 13px/1 "Instrument Sans",Arial,sans-serif}
+#duel{position:fixed;z-index:3;left:0;right:0;top:calc(var(--t) + 58px);text-align:center;padding:0 20px;pointer-events:none}
+#duel h2{font-size:clamp(38px,min(5.4vw,9vh),72px)}#duel button{pointer-events:auto}
+#pick{position:fixed;z-index:3;left:50%;transform:translateX(-50%);bottom:calc(var(--b) + 84px);width:min(760px,calc(100% - 32px));display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#pick button{min-height:76px;padding:10px 14px;border-radius:4px;background:#fff;color:var(--ink);text-align:center}
+#pick b{display:block;font:600 24px/1.05 "Instrument Sans",Arial,sans-serif;font-stretch:82%;letter-spacing:-.03em}#pick span{font-size:14px;color:#4d555b}
+#pick .ok{background:var(--hot);color:#fff}#pick .ok span{color:#fff}#pick .no{opacity:.55}
+.pips{display:flex;gap:5px;justify-content:center;margin-bottom:12px}.pips i{width:24px;height:7px;background:#14171a2e}.pips .y{background:var(--hot)}.pips .n{background:#14171a}
+#list{position:fixed;z-index:9;inset:0;overflow:auto;background:#fff;color:#14171a;padding:calc(var(--t) + 10px) var(--r) 50px var(--l)}
+#list .in{max-width:1100px;margin:auto}#list .top{position:sticky;top:0;background:#fff;display:flex;gap:10px;padding:8px 0}
+#q{flex:1;min-height:48px;border:2px solid #14171a;border-radius:4px;padding:0 14px;background:#fff}
+#ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:0 26px}
+#ul a{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:12px 0;border-bottom:1px solid #14171a22;text-decoration:none}#ul b{font:600 21px/1.1 "Instrument Sans",Arial,sans-serif;font-stretch:82%;letter-spacing:-.03em}#ul em{font-style:normal;font-weight:700}#ul span{font-size:14px;color:#4d555b;grid-column:1/-1}
+.note{font-size:14px;color:#4d555b;max-width:80ch}
+#load{position:fixed;z-index:3;left:var(--l);bottom:110px;font:600 30px/1 "Instrument Sans",Arial,sans-serif;font-stretch:82%;letter-spacing:-.03em}
+#seen{font-size:14px;color:var(--dim);margin-right:6px;font-variant-numeric:tabular-nums}
+.act{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.act .chip{min-height:40px;font-size:14px;padding:0 13px}.act .big{margin:0}.chip.y{background:#14171a;color:#fff;font-weight:700}
+.fd{display:flex;gap:6px;align-items:stretch;margin-top:14px}.fd>button:first-child{flex:1;padding:11px 14px;border-radius:4px;background:#fff;color:var(--ink);font-weight:700;line-height:1.3;font-size:15px}.fd small{display:block;font-weight:500;font-size:13px;color:#4d555b}
+.ry{font-size:clamp(70px,min(9vw,19vh),150px)!important;font-variant-numeric:tabular-nums}.rk{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:4px;font-size:14px}.rk li{position:relative;height:26px;line-height:26px;padding-left:9px;background:#14171a14}.rk i{position:absolute;inset:0 auto 0 0;background:#8b959b;opacity:.55}.rk .n i{background:var(--hot);opacity:1}.rk .n{color:#fff;font-weight:700}.rk .n.s{color:var(--ink)}.rk span{position:relative}
+.sl{display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:baseline;margin-top:14px;font-size:15px;pointer-events:auto}.sl b{font:600 26px/1 "Instrument Sans",Arial,sans-serif;font-stretch:82%;letter-spacing:-.03em;color:var(--hot)}.sl input{grid-column:1/-1;width:100%;height:40px;margin:0;accent-color:var(--hot);cursor:pointer}
+#cs{pointer-events:auto;margin-top:14px;min-height:46px;width:min(320px,100%);padding:0 14px;border-radius:4px;border:0;background:#fff;color:var(--ink);font:inherit;font-weight:700}
+#tip{position:fixed;z-index:6;pointer-events:none;padding:7px 11px;border-radius:4px;background:#fff;color:var(--ink);font-size:14px;line-height:1.25;transform:translate(-50%,calc(-100% - 14px));white-space:nowrap}#tip b{display:block}
+#ask{position:fixed;z-index:3;left:50%;transform:translateX(-50%);bottom:calc(var(--b) + 90px);width:min(740px,calc(100% - 32px))}#ask form{display:flex;gap:8px;padding:6px;border-radius:6px;background:#fff;margin-top:14px}#aq{flex:1;border:0;background:none;color:var(--deep);padding:0 14px;min-height:48px;font-size:17px;outline:0}#ask form:focus-within{box-shadow:0 0 0 4px var(--hot)}#ab{min-height:48px;padding:0 24px;border-radius:4px;background:var(--hot);color:var(--deep);font-weight:700}
+#ans{white-space:pre-wrap;overflow:auto;max-height:min(52vh,calc(100vh - 300px));padding:18px 20px;border-radius:6px;background:var(--deep);font-size:17px}
+body[data-m=ask] #sc{background:linear-gradient(0deg,#d3d7d9f5 24%,#d3d7d9b8 60%,#d3d7d900 84%)}
+#pick.four{grid-template-columns:repeat(4,1fr);width:min(980px,calc(100% - 32px))}#pick.four button{min-height:64px}#pick.four span:empty{display:none}
+@media(max-width:1050px){#pick.four{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){#seen{font-size:13px}.act{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-24px;padding-right:24px;margin-top:10px}.fd{margin-top:10px}.fd>button:first-child{font-size:14px;padding:9px 12px}.ry{font-size:74px!important}.rk{gap:3px;margin-top:8px}.rk li{height:22px;line-height:22px}.sl{margin-top:8px}.sl input{height:34px}#dock nav{overflow-x:auto;scrollbar-width:none}#ask{bottom:calc(var(--b) + 74px)}#sc{background:linear-gradient(0deg,#d3d7d9fa calc(var(--sh,50vh) - 40px),#d3d7d900 calc(var(--sh,50vh) + 46px))}#say{bottom:calc(var(--b) + 134px);width:calc(100% - 48px)}h1,h2{font-size:38px}.fact{font-size:16px;margin-top:9px;line-height:1.35}.nums{margin-top:11px}.nums b{font-size:27px}.yr{font-size:22px;margin-bottom:6px}.src{margin-top:8px}
+#dock{flex-direction:column-reverse;gap:0;padding-top:4px;align-items:stretch}#dock nav{justify-content:space-between}#dock nav button{min-height:54px;padding:0 9px;font-size:15px}#scr{height:50px}#pick{bottom:calc(var(--b) + 74px)}.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-24px;padding-right:24px;margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+button{transition:transform .12s ease,background-color .18s ease,color .18s ease}button:active{transform:scale(.965)}#dock nav,#dock{--e:cubic-bezier(.3,.9,.25,1)}
+.ind{position:absolute;left:0;top:0;pointer-events:none;opacity:0;transition:transform .42s var(--e),width .42s var(--e)}
+#toast{position:fixed;z-index:8;left:50%;top:calc(var(--t) + 66px);transform:translate(-50%,-30px);opacity:0;pointer-events:none;transition:transform .4s cubic-bezier(.2,.9,.2,1),opacity .3s;padding:13px 20px;background:#fff;color:#111;font-weight:700;border-radius:8px;max-width:calc(100% - 32px);text-align:center}#toast.on{transform:translate(-50%,0);opacity:1}
+.guess{margin:18px auto 0;width:min(560px,100%);pointer-events:auto}.guess output{display:block;font-variant-numeric:tabular-nums}.guess input{width:100%;height:48px;margin:6px 0 10px;cursor:grab}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.ind{height:4px;background:var(--hot)}#dock nav{position:relative}#dock nav button[aria-pressed=true]{border-color:transparent}.guess output{font:600 64px/1 "Instrument Sans",Arial,sans-serif;font-stretch:82%;letter-spacing:-.03em;color:var(--hot)}.guess input{accent-color:var(--hot)}#pick .guess .big{display:inline-block;min-height:52px;margin:0;padding:0 34px;background:var(--hot);color:var(--deep);font-weight:700}#pick .guess input{margin:0 0 6px}@media(min-width:761px){.guess output{font-size:46px}.guess{margin-top:0}}#pick:has(.guess){display:block;text-align:center}#toast{color:var(--deep);border-radius:4px}
+.skip{min-height:52px;padding:0 20px;color:var(--ink);font-weight:600}.first #dock{opacity:0;pointer-events:none}#dock{transition:opacity .5s}#pick .guess .skip{background:none;display:inline-block;width:auto}
+#pick .guess .skip{color:var(--ink);margin-left:6px;min-height:52px}#pick .guess #gw{margin-top:14px}#hl{background:var(--deep);padding:3px 9px;border-radius:3px}
+.nx{width:46px;height:46px;flex:none;display:grid;place-items:center;border-radius:50%;background:#14171a0f}.nx:hover{background:#14171a22}.nx svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}#scr{gap:8px}.try{margin:18px 0 0;font-size:14px;color:var(--dim)}.try+.act{margin-top:7px}
+@media(max-width:760px){.try{margin-top:10px}#dock nav button{padding:0 14px}}
+#toast{width:max-content}
+#aq,#toast,#cs,#tip,#q{color:var(--ink)}#aq::placeholder{color:#6a7278;opacity:1}
+.yr{font-size:19px!important;letter-spacing:-.01em!important}.nums b{font-size:27px!important}#dock{background:#f4f5f5;box-shadow:0 -1px #14171a1a}#dock nav button{font-weight:600}#say .chip:not(.y):not([aria-pressed=true]){background:#fffffff0}
+.sl input{height:34px}.sl{margin-top:16px}body[data-m=site] #sc{background:linear-gradient(180deg,#d3d7d9e0 26px,#d3d7d900 84px),linear-gradient(90deg,#d3d7d9f0 14%,#d3d7d9b0 28%,#d3d7d900 40%)}
+#ans{color:var(--ink)}.logo{font-size:20px!important}#hl{font-size:19px!important}#duel h2{font-size:clamp(34px,min(4.6vw,8vh),62px)!important}
+@media(max-width:760px){.yr{font-size:16px!important}.nums b{font-size:23px!important}body[data-m=site] #sc{background:linear-gradient(180deg,#d3d7d9e6 40px,#d3d7d900 104px),linear-gradient(0deg,#d3d7d9fa calc(var(--sh,50vh) - 40px),#d3d7d900 calc(var(--sh,50vh) + 46px))}}
+.tl{display:grid;gap:4px;margin:10px 0 14px;max-height:min(300px,32vh);overflow:auto;pointer-events:auto}.tl button{position:relative;display:flex;justify-content:space-between;gap:12px;min-height:40px;padding:0 14px;align-items:center;border:0;border-radius:12px;background:rgba(255,255,255,.62);color:#14171a;font:inherit;font-weight:600;text-align:left;cursor:pointer;overflow:hidden;flex:none}.tl i{position:absolute;inset:0 auto 0 0;background:rgba(240,69,26,.2)}.tl small{margin-left:8px;font-weight:400;opacity:.7}.tl span,.tl b{position:relative}.tl b{white-space:nowrap}.tl button:hover{background:#fff}
+</style></head><body><canvas id="gl" tabindex="0" aria-label="A street of 3D buildings at true scale. Drag or use the arrow keys to walk. The search button opens a text list."></canvas>
+<div id="sc"></div>
+<header><button class="logo" id="home">Architecture Atlas</button><span id="seen"></span><button class="ic" id="snd" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="wv" d="M17 8.5a5 5 0 0 1 0 7M19.5 6a8.5 8.5 0 0 1 0 12"/></svg></button><button class="ic" id="lb" aria-label="Find a building"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg></button></header>
+<div id="load">Building 75 models…</div>
+<section id="say" aria-live="polite" hidden></section>
+<div class="lb" id="hl" hidden></div><div class="lb" id="you" hidden>You</div>
+<div id="tip" hidden></div><section id="ask" hidden><div id="ans" hidden aria-live="polite"></div><div class="act" id="anx"></div><h2 id="askh">Ask anything about buildings.</h2><div class="act" id="ex"></div><form id="af"><input id="aq" maxlength="400" autocomplete="off" aria-label="Your question" placeholder="Why doesn’t it fall over?"><button id="ab">Ask</button></form></section><section id="duel" hidden></section><div id="pick" hidden></div>
+<footer id="dock"><nav aria-label="Views"><button data-m="time">Walk</button><button data-m="race">Race</button><button data-m="map">Map</button><button data-m="duel">Quiz</button><button data-m="ask">Ask</button></nav><div id="scr"><button class="nx" id="pv" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="play">Play</button><button class="nx" id="nx" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><input id="ts" type="range" min="0" max="1000" value="0" aria-label="Position on the street"></div></footer>
+<section id="list" hidden aria-label="Every building"><div class="in"><p class="note" style="margin:0">More like this: <a href="https://endurak-power-atlas.static.hf.space/">Power Atlas</a>, who runs every country. <a href="https://endurak-nigeria-football.static.hf.space/">Nigeria, the long match</a>, 122 years of football.</p><div class="top"><input id="q" type="search" placeholder="Building or country" aria-label="Building or country"><button class="ic" id="lx" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div><ul id="ul"><li><a href="#park"><b>270 Park Avenue</b><em>423 m</em><span>2025, United States. A 60-storey bank headquarters that meets the street on a few fanned legs. New York’s largest all-electric tower.</span></a></li>
+<li><a href="#angkor"><b>Angkor Wat</b><em>65 m</em><span>1150, Cambodia. The largest religious complex in the world.</span></a></li>
+<li><a href="#bauh"><b>Bauhaus Dessau</b><em></em><span>1926, Germany. A design school with outer walls of glass.</span></a></li>
+<li><a href="#boro"><b>Borobudur</b><em>35 m</em><span>around 800, Indonesia. Nine platforms, 2,672 carved panels and 504 Buddhas.</span></a></li>
+<li><a href="#burj"><b>Burj Khalifa</b><em>828 m</em><span>2010, United Arab Emirates. The tallest building in the world. Jeddah Tower, still being built, has passed 500 m and is planned to reach 1,000.</span></a></li>
+<li><a href="#cn"><b>CN Tower</b><em>553.3 m</em><span>1976, Canada. Built by a railway company.</span></a></li>
+<li><a href="#bras"><b>Cathedral of Brasília</b><em></em><span>1970, Brazil. You enter through a tunnel under a pool of water.</span></a></li>
+<li><a href="#pomp"><b>Centre Pompidou</b><em>42 m</em><span>1977, France. Pipes, stairs and structure are all on the outside.</span></a></li>
+<li><a href="#redeem"><b>Christ the Redeemer</b><em>38 m</em><span>1931, Brazil. A statue 30 m high on a base of 8 m, with arms 28 m wide. It is drawn here as a plain block of the right height, because the sculpture is the artist’s own.</span></a></li>
+<li><a href="#chrys"><b>Chrysler Building</b><em>318.9 m</em><span>1930, United States. The tallest building in the world, for 11 months.</span></a></li>
+<li><a href="#lali"><b>Church of Saint George</b><em></em><span>around 1200, Ethiopia. Cut downwards into solid rock. The roof is level with the ground.</span></a></li>
+<li><a href="#cologne"><b>Cologne Cathedral</b><em>157 m</em><span>1880, Germany. Begun in 1248, finished in 1880: 632 years.</span></a></li>
+<li><a href="#colos"><b>Colosseum</b><em>48 m</em><span>AD 80, Italy. The largest amphitheatre of the ancient world, up in about eight years.</span></a></li>
+<li><a href="#djing"><b>Djinguereber Mosque</b><em>16 m</em><span>1327, Mali. Part of the centre of learning at Timbuktu. Made mostly of earth.</span></a></li>
+<li><a href="#east"><b>Eastgate Centre</b><em></em><span>1996, Zimbabwe. Its airflow was inspired by termite mounds.</span></a></li>
+<li><a href="#eiffel"><b>Eiffel Tower</b><em>330 m</em><span>1889, France. Leading artists protested against it. It was finished in about two years.</span></a></li>
+<li><a href="#castillo"><b>El Castillo</b><em>30 m</em><span>around 1000, Mexico. Four stairs of 91 steps, plus the top platform: 365.</span></a></li>
+<li><a href="#empire"><b>Empire State Building</b><em>443.2 m</em><span>1931, United States. 102 floors, up in little more than a year.</span></a></li>
+<li><a href="#falling"><b>Fallingwater</b><em></em><span>1937, United States. A weekend house built over a waterfall. Its terraces hang in the air.</span></a></li>
+<li><a href="#forbid"><b>Forbidden City</b><em></em><span>1420, China. 24 emperors lived here. 980 of its buildings still stand.</span></a></li>
+<li><a href="#gando"><b>Gando Primary School</b><em></em><span>2001, Burkina Faso. Francis Kéré’s first building, for his home village. He later became the first African to win the Pritzker Prize.</span></a></li>
+<li><a href="#arch"><b>Gateway Arch</b><em>192 m</em><span>1965, United States. The tallest arch in the world, and exactly as wide as it is tall.</span></a></li>
+<li><a href="#djenne"><b>Great Mosque of Djenné</b><em>16 m</em><span>1907, Mali. The largest mud-brick building in the world. The town replasters it by hand.</span></a></li>
+<li><a href="#kair"><b>Great Mosque of Kairouan</b><em>31.5 m</em><span>founded 670, Tunisia. One of the oldest places of worship in the Islamic world.</span></a></li>
+<li><a href="#giza"><b>Great Pyramid of Giza</b><em>146.6 m</em><span>around 2600 BC, Egypt. The tallest thing people had ever made, for more than 3,700 years. Erosion and stone robbers have since cut it to 138.5 m.</span></a></li>
+<li><a href="#gwall"><b>Great Wall at Mutianyu</b><em></em><span>begun mid-6th century, rebuilt 1569, China. Its Ming builders put sticky rice in the mortar.</span></a></li>
+<li><a href="#zimb"><b>Great Zimbabwe</b><em>11 m</em><span>13th to 14th century, Zimbabwe. Walls 11 m high, with no mortar between the stones.</span></a></li>
+<li><a href="#gugg"><b>Guggenheim Bilbao</b><em></em><span>1997, Spain. Curved outside walls, clad in titanium.</span></a></li>
+<li><a href="#tepe"><b>Göbekli Tepe</b><em>5.5 m</em><span>around 9500 BC, Turkey. Raised by people who had not yet invented pottery.</span></a></li>
+<li><a href="#hsbc"><b>HSBC Building</b><em>178.8 m</em><span>1986, Hong Kong. The floors hang from the steel outside, like a bridge stood on end. So nothing holds them up in the middle.</span></a></li>
+<li><a href="#hagia"><b>Hagia Sophia</b><em>55 m</em><span>537, Turkey. Built in about five years. A church, then a mosque, then a museum, and a mosque again since 2020.</span></a></li>
+<li><a href="#hall"><b>Hallgrímskirkja</b><em>74.5 m</em><span>1986, Iceland. The largest church in Iceland.</span></a></li>
+<li><a href="#hassan"><b>Hassan II Mosque</b><em>210 m</em><span>1993, Morocco. A laser at the top points to Mecca.</span></a></li>
+<li><a href="#himeji"><b>Himeji Castle</b><em>46.4 m</em><span>1609, Japan. 83 buildings, laid out to confuse attackers.</span></a></li>
+<li><a href="#horyu"><b>Hōryū-ji pagoda</b><em>32.45 m</em><span>around 700, Japan. One of the oldest wooden buildings alive. Its central pillar was cut down in 594.</span></a></li>
+<li><a href="#icon"><b>Iconic Tower</b><em>393.8 m</em><span>2020s, Egypt. The tallest building in Africa, in Egypt’s new capital.</span></a></li>
+<li><a href="#lapyr"><b>La Pyramide</b><em></em><span>1973, Ivory Coast. A tower inspired by the life of an African market.</span></a></li>
+<li><a href="#lara"><b>Larabanga Mosque</b><em></em><span>1421, Ghana. The oldest mosque in Ghana, only 8 m wide.</span></a></li>
+<li><a href="#pisa"><b>Leaning Tower of Pisa</b><em>56.67 m</em><span>1372, Italy. It began to lean while they were still building it.</span></a></li>
+<li><a href="#biblio"><b>Library of Alexandria</b><em>32 m</em><span>2002, Egypt. Shelf space for eight million books, under a roof tilted at the sea.</span></a></li>
+<li><a href="#lotus"><b>Lotus Temple</b><em>40.8 m</em><span>1986, India. 27 concrete petals in three rings of nine.</span></a></li>
+<li><a href="#louvre"><b>Louvre Pyramid</b><em>21.6 m</em><span>1989, France. The front door of a museum, in glass and metal.</span></a></li>
+<li><a href="#machu"><b>Machu Picchu</b><em></em><span>around 1450, Peru. A stone city on a ridge 2,430 m up in the Andes.</span></a></li>
+<li><a href="#merd"><b>Merdeka 118</b><em>678.9 m</em><span>2023, Malaysia. The second tallest building in the world.</span></a></li>
+<li><a href="#necom"><b>NECOM House</b><em>160 m</em><span>1979, Nigeria. Tallest in West Africa when it opened. Its mast is also a lighthouse.</span></a></li>
+<li><a href="#natl"><b>National Theatre, Lagos</b><em></em><span>1976, Nigeria. Shaped like a soldier’s cap. Named after Wole Soyinka since 2024.</span></a></li>
+<li><a href="#notre"><b>Notre-Dame de Paris</b><em>96 m</em><span>1260, France. Stone arms outside push the walls in, which let builders cut larger windows. Burned in 2019, open again since 2024.</span></a></li>
+<li><a href="#ronch"><b>Notre-Dame du Haut</b><em></em><span>1955, France. The roof does not quite touch the walls. A line of daylight slips in.</span></a></li>
+<li><a href="#yamou"><b>Our Lady of Peace</b><em>158 m</em><span>1989, Ivory Coast. The largest church in the world, says Guinness.</span></a></li>
+<li><a href="#panth"><b>Pantheon</b><em>43.3 m</em><span>around AD 126, Italy. Still the largest dome of plain concrete, with no steel inside.</span></a></li>
+<li><a href="#parth"><b>Parthenon</b><em>13.7 m</em><span>432 BC, Greece. Its lines curve very slightly so that they look straight.</span></a></li>
+<li><a href="#petro"><b>Petronas Towers</b><em>451.9 m</em><span>1998, Malaysia. Still the tallest twin towers in the world.</span></a></li>
+<li><a href="#potala"><b>Potala Palace</b><em>119 m</em><span>begun 1645, Tibet, China. More than 1,000 rooms. Copper was poured into the foundations against earthquakes.</span></a></li>
+<li><a href="#djoser"><b>Pyramid of Djoser</b><em>62.5 m</em><span>around 2650 BC, Egypt. The first Egyptian pyramid. Six platforms, stacked.</span></a></li>
+<li><a href="#sun"><b>Pyramid of the Sun</b><em>65 m</em><span>around AD 200, Mexico. Its builders left no name for it. The Aztecs gave it this one centuries later.</span></a></li>
+<li><a href="#meroe"><b>Pyramids of Meroë</b><em></em><span>from about 300 BC, Sudan. Kings and queens of Kush are buried here. Each pyramid is under 30 m.</span></a></li>
+<li><a href="#qutb"><b>Qutb Minar</b><em>72.5 m</em><span>1220, India. 399 steps to the top.</span></a></li>
+<li><a href="#abomey"><b>Royal Palaces of Abomey</b><em></em><span>from the 1600s, Benin. The seat of the kings of Dahomey. Up to 8,000 people lived inside.</span></a></li>
+<li><a href="#sagr"><b>Sagrada Família</b><em>172.5 m</em><span>1882 to 2026, Spain. Its tallest tower was completed in February 2026, a century after its architect died. Now the tallest church in the world.</span></a></li>
+<li><a href="#basil"><b>Saint Basil’s Cathedral</b><em>47.5 m</em><span>1561, Russia. Ordered by Ivan the Terrible to mark a conquest.</span></a></li>
+<li><a href="#shang"><b>Shanghai Tower</b><em>632 m</em><span>2014, China. It twists as it climbs, which weakens the wind.</span></a></li>
+<li><a href="#samar"><b>Spiral minaret, Samarra</b><em>52 m</em><span>851, Iraq. The stair is on the outside. Its mosque was the largest in the world.</span></a></li>
+<li><a href="#pauls"><b>St Paul’s Cathedral</b><em>111 m</em><span>1710, England. What looks like one dome is three, one inside another.</span></a></li>
+<li><a href="#peters"><b>St Peter’s Basilica</b><em>136.6 m</em><span>1626, Vatican City. Took 120 years. Michelangelo worked on the dome and died before it rose.</span></a></li>
+<li><a href="#henge"><b>Stonehenge</b><em>7.3 m</em><span>around 2500 BC, England. The horizontal stones are held on with joints borrowed from woodwork.</span></a></li>
+<li><a href="#sydney"><b>Sydney Opera House</b><em>67 m</em><span>1973, Australia. Its architect resigned before it was finished.</span></a></li>
+<li><a href="#taipei"><b>Taipei 101</b><em>508 m</em><span>2004, Taiwan. A 660-tonne steel ball hangs near the top and sways against the wind.</span></a></li>
+<li><a href="#taj"><b>Taj Mahal</b><em>73 m</em><span>1648, India. A tomb for the emperor’s wife, built by more than 20,000 people.</span></a></li>
+<li><a href="#gherk"><b>The Gherkin</b><em>180 m</em><span>2003, England. Almost every pane of glass is flat. Only the one at the very top is curved.</span></a></li>
+<li><a href="#shard"><b>The Shard</b><em>309.6 m</em><span>2012, England. The tallest building in the United Kingdom.</span></a></li>
+<li><a href="#petra"><b>The Treasury, Petra</b><em>39.1 m</em><span>early 1st century AD, Jordan. Not built up but cut down: it was carved out of a cliff.</span></a></li>
+<li><a href="#savoye"><b>Villa Savoye</b><em>9.4 m</em><span>1931, France. A house lifted onto thin columns, with a garden on the roof.</span></a></li>
+<li><a href="#moat"><b>Walls of Benin City</b><em></em><span>around 1280, Nigeria. Dug by hand. Guinness has listed the wider network as the longest earthworks made before machines.</span></a></li>
+<li><a href="#wash"><b>Washington Monument</b><em>169 m</em><span>1884, United States. The stone changes colour partway up, where building stopped for years.</span></a></li>
+<li><a href="#zayed"><b>Zayed National Museum</b><em>123 m</em><span>2025, United Arab Emirates. Five steel towers shaped like a falcon’s wing feathers. They work as chimneys, drawing cool air through the museum.</span></a></li></ul>
+<p class="note"><b>The database.</b> The 630 extra buildings on the map come from Wikidata. Each year and height was compared with the fact box on Wikipedia, read through DBpedia, and is shown only where the two agree. 2,086 candidates were checked. The rest failed that test, were not buildings, or are already on the street. The two sources share some editors, so agreement is a check, not proof.</p><p class="note">Heights are to the very top, spires and masts included, as given by Wikipedia and Wikidata, read on 23 December 2026. The Great Pyramid stands at the height it had when new. Where no confirmed height was found the page says so, and the model is drawn at an approximate size and left out of the height view. Early dates are estimates by archaeologists. Every city view is drawn from Overture Maps and OpenStreetMap. A building from the map gets one only when the height mapped there agrees with ours, or when it has no height in our list and its parts are mapped in detail. Seven Wonders notes: Wikipedia, Smithsonian Magazine, National Geographic, NPR and the Public Domain Review. The models are simplified by hand from basic solids; they show the idea of each building, not every detail. On the map, sizes are evened out and close neighbours are nudged apart. Shapes of countries: Natural Earth.</p></div></section>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/earcut@2.2.4/dist/earcut.min.js"></script>
+<script src="./together.js"></script><script src="./map1.js"></script><script src="./map2.js"></script><script src="./data.js"></script><script src="./models.js"></script><script src="./more.js"></script><script src="./studio.js"></script><script src="./app.js"></script></body></html>
