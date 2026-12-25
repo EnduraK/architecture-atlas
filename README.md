@@ -10,6 +10,8 @@
 
 - 75 buildings in 3D on one street, so you can compare a pyramid with a skyscraper.
 - 630 more on a world map.
+- Any building in your hands: turn it, cut it open, take it apart, and press a piece to read what it does.
+- Search a piece, such as "dome" or "arch", across all 75 buildings.
 - Buildings standing among their real neighbours, using open city maps.
 - A race through time, a quiz and a question box.
 
@@ -27,6 +29,7 @@ It is plain JavaScript and Three.js. There is no build step and no framework.
 |---|---|
 | `data.js` | The 75 buildings: heights, dates and facts |
 | `models.js` | Builds each one from simple solids, in metres |
+| `parts.js` | The name and the job of every piece, 397 kinds across the 75 buildings |
 | `more.js` | The 630 map buildings |
 | `m0.json` to `m8.json`, `c0.json` to `c6.json` | The real cities around them |
 | `map1.js`, `map2.js` | Country shapes |
@@ -51,3 +54,7 @@ Then open `http://localhost:8000`.
 - Country shapes: Natural Earth
 
 Each source keeps its own licence.
+
+## Rights
+
+© 2026 Khalik Oketokoun. All rights reserved. You may read the code and share links to the site. You may not copy, republish or sell it without written permission. Data from the sources above stays under its own licence.
